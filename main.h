@@ -10,6 +10,8 @@ int print_char(va_list args);
 int print_string(va_list args);
 int print_number_rec(unsigned int n);
 int print_int(va_list args);
+int print_binary_rec(unsigned int n);
+int print_binary(va_list args);
 int handle_specifier(char spec, va_list args);
 
 #endif /* MAIN_H */

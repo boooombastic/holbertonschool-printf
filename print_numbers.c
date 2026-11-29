@@ -53,3 +53,39 @@ int print_int(va_list args)
 
 	return (count + step);
 }
+
+/**
+ * print_binary_rec - recursively prints an unsigned int in binary
+ * @n: unsigned integer to convert
+ *
+ * Return: number of characters printed, or -1 on error
+ */
+int print_binary_rec(unsigned int n)
+{
+	int count = 0, step;
+
+	if (n >> 1)
+	{
+		step = print_binary_rec(n >> 1);
+		if (step == -1)
+			return (-1);
+		count += step;
+	}
+	if (_putchar((n & 1) + '0') == -1)
+		return (-1);
+
+	return (count + 1);
+}
+
+/**
+ * print_binary - prints an unsigned int argument in binary (%b)
+ * @args: variadic arguments list
+ *
+ * Return: number of characters printed, or -1 on error
+ */
+int print_binary(va_list args)
+{
+	unsigned int n = va_arg(args, unsigned int);
+
+	return (print_binary_rec(n));
+}

@@ -7,3 +7,4 @@ Custom implementation of the C standard library `printf` function (`_printf`).
 - `%s`: Prints a string of characters.
 - `%%`: Prints a literal percent sign.
 - `%d`, `%i`: Prints a signed decimal integer.
+- `%b`: Converts an unsigned integer to binary.
