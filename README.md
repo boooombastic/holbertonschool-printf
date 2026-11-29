@@ -1,0 +1,8 @@
+# C - printf
+
+Custom implementation of the C standard library `printf` function (`_printf`).
+
+## Supported Specifiers
+- `%c`: Prints a single character.
+- `%s`: Prints a string of characters.
+- `%%`: Prints a literal percent sign.
