@@ -8,6 +8,8 @@ int _printf(const char *format, ...);
 int _putchar(char c);
 int print_char(va_list args);
 int print_string(va_list args);
+int print_number_rec(unsigned int n);
+int print_int(va_list args);
 int handle_specifier(char spec, va_list args);
 
 #endif /* MAIN_H */

@@ -63,6 +63,8 @@ int handle_specifier(char spec, va_list args)
 		return (print_string(args));
 	if (spec == '%')
 		return (_putchar('%'));
+	if (spec == 'd' || spec == 'i')
+		return (print_int(args));
 
 	if (_putchar('%') == -1 || _putchar(spec) == -1)
 		return (-1);
