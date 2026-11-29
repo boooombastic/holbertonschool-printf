@@ -67,6 +67,14 @@ int handle_specifier(char spec, va_list args)
 		return (print_int(args));
 	if (spec == 'b')
 		return (print_binary(args));
+	if (spec == 'u')
+		return (print_unsigned(args));
+	if (spec == 'o')
+		return (print_octal(args));
+	if (spec == 'x')
+		return (print_hex_lower(args));
+	if (spec == 'X')
+		return (print_hex_upper(args));
 
 	if (_putchar('%') == -1 || _putchar(spec) == -1)
 		return (-1);
