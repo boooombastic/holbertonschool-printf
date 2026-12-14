@@ -26,12 +26,12 @@ int print_base_rec(unsigned int n, unsigned int base, const char *digits)
 }
 
 /**
- * print_unsigned - prints an unsigned decimal integer (%u)
+ * print_uint - prints an unsigned decimal integer (%u)
  * @args: variadic arguments list
  *
  * Return: number of characters printed, or -1 on error
  */
-int print_unsigned(va_list args)
+int print_uint(va_list args)
 {
 	unsigned int n = va_arg(args, unsigned int);
 

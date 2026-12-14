@@ -68,7 +68,7 @@ int handle_specifier(char spec, va_list args)
 	if (spec == 'b')
 		return (print_binary(args));
 	if (spec == 'u')
-		return (print_unsigned(args));
+		return (print_uint(args));
 	if (spec == 'o')
 		return (print_octal(args));
 	if (spec == 'x')
